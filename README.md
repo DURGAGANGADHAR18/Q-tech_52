@@ -28,3 +28,4 @@ QSoft_Utill/
     ├── qr_generator.html
     ├── about.html
     └── contact.html
+Updated by DURGAGANGADHAR18
